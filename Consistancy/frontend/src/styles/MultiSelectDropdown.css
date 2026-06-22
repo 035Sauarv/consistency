@@ -1,0 +1,94 @@
+.ms-field {
+    position: relative;
+    width: 100%;
+}
+
+.ms-field>label {
+    display: block;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.ms-control {
+    height: 48px;
+    border: 1px solid #dbe3ef;
+    border-radius: 14px;
+    padding: 0 14px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.ms-control span {
+    color: #334155;
+    font-weight: 600;
+}
+
+.ms-menu {
+    position: absolute;
+    top: 78px;
+    left: 0;
+    z-index: 50;
+    width: 100%;
+    max-height: 280px;
+    overflow-y: auto;
+    background: white;
+    border: 1px solid #dbe3ef;
+    border-radius: 14px;
+    padding: 10px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.16);
+}
+
+.ms-search {
+    height: 40px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.ms-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+.ms-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 8px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.ms-option:hover {
+    background: #f1f5f9;
+}
+
+.ms-option span {
+    font-size: 14px;
+    color: #334155;
+}
+
+.dark-theme .ms-control,
+.dark-theme .ms-menu,
+.dark-theme .ms-search {
+    background: #020617;
+    border-color: #334155;
+}
+
+.dark-theme .ms-control span,
+.dark-theme .ms-option span {
+    color: #e2e8f0;
+}
+
+.dark-theme .ms-option:hover {
+    background: #1e293b;
+}

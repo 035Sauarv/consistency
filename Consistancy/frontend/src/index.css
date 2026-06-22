@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    background: #f5f7fb;
+}
+
+.dark-theme {
+    min-height: 100vh;
+    background: #020617;
+    color: white;
+}
+
+.light-theme {
+    min-height: 100vh;
+    background: #f5f7fb;
+    color: #0f172a;
+}
+
+.dark-theme .dashboard,
+.dark-theme .upload-page,
+.dark-theme .consistency-page {
+    background: #020617;
+    color: white;
+}
+
+.dark-theme .start-card,
+.dark-theme .action-panel,
+.dark-theme .stat-card,
+.dark-theme .upload-card,
+.dark-theme .filter-card,
+.dark-theme .table-card,
+.dark-theme .panel,
+.dark-theme .login-card,
+.dark-theme .register-card {
+    background: #0f172a;
+    color: white;
+    border: 1px solid #1e293b;
+}
+
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3 {
+    color: white;
+}
+
+.dark-theme p,
+.dark-theme label {
+    color: #cbd5e1;
+}
+
+.dark-theme input,
+.dark-theme select {
+    background: #020617;
+    color: white;
+    border-color: #334155;
+}
+
+.dark-theme table {
+    background: #0f172a;
+    color: white;
+}
+
+.dark-theme thead {
+    background: #1e293b;
+}
+
+.dark-theme td,
+.dark-theme th {
+    color: #e2e8f0;
+    border-color: #334155;
+}
